@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""6 章用: 難読化されたクラッシュログを実機（エミュレータ）で取り、mapping.txt で元に戻す。
+"""難読化されたクラッシュログを実機（エミュレータ）で取り、mapping.txt で元に戻す。
 
 前提: adb で端末が 1 台つながっていること。
   python3 scripts/retrace_demo.py [release|hardened]

@@ -195,12 +195,12 @@ def write_markdown(results, sizes, rules) -> None:
     lines = ["# 難読化デモ レポート", "",
              "`python3 scripts/report.py` で自動生成。🔴 = 探した文字列がすべて逆コンパイル結果に残っている。", "",
              "## 検査ケース一覧", "",
-             "| ID | 章 | 内容 | R8 なし | R8（デフォルト） | R8＋対策 | クラスの扱い（R8 デフォルト） |",
-             "|---|---|---|---|---|---|---|"]
+             "| ID | 内容 | R8 なし | R8（デフォルト） | R8＋対策 | クラスの扱い（R8 デフォルト） |",
+             "|---|---|---|---|---|---|"]
     for r in results:
         c = r["case"]
         st = " / ".join(s for s, _ in r["variants"]["release"]["statuses"]) or "—"
-        lines.append(f"| [{c['id']}](cases/{c['id']}.md) | {c['chapter']} | {c['title']} | "
+        lines.append(f"| [{c['id']}](cases/{c['id']}.md) | {c['title']} | "
                      + " | ".join(mark(r["variants"][v]) for v in VARIANTS) + f" | {st} |")
     lines += ["", "## APK サイズ（③ メリット）", "",
               "| ビルド | APK | DEX（非圧縮） | 参照メソッド数 |", "|---|---|---|---|"]
