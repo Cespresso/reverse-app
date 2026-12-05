@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">社内メモ</string>
+    <string name="run_demo">デモを実行</string>
+    <!-- L01: string resource は文言もリソース名もそのまま残る -->
+    <string name="admin_menu_unlock_hint">管理者メニューはバージョン番号を 7 回タップすると開きます</string>
+    <string name="premium_feature_flag_description">有料プラン限定: AI 要約（社内β）</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "_comment": "L05: assets 配下のファイルは R8 の対象外。中身はそのまま APK に入る",
+  "staging_base_url": "https://staging-api.internal.example.com",
+  "feature_flags": {
+    "enable_ai_summary_beta": true,
+    "enable_admin_debug_menu": false
+  }
+}
