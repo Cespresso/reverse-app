@@ -1,0 +1,17 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+/out/
+__pycache__/
+
+# iOS の検証で生成されるもの
+/ios/out/
+xcuserdata/
+*.xcuserstate
+
+# 公開しないもの
+/qiita/
+/private/
