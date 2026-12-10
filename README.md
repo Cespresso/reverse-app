@@ -17,6 +17,12 @@ Android は R8 による難読化で何が隠れて何が隠れないかを、iO
 アプリは「社内メモ」アプリという設定で、漏れたら困る情報（ダミーの API キー、隠し画面、API のパスなど）をケースごとに埋め込んである。
 各ファイル冒頭のコメントにケース番号（B01、L07 など）を書いている。ケースの定義は [scripts/cases.py](scripts/cases.py)。
 
+Android のサンプルアプリの画面。「デモを実行」を押すと、各ケースの処理が動いて結果が並ぶ。
+
+| 起動直後 | デモを実行したあと |
+|---|---|
+| <img src="docs/images/android-main.png" width="270" alt="起動直後の画面"> | <img src="docs/images/android-demo.png" width="270" alt="デモを実行したあとの画面"> |
+
 ## Android
 
 ビルドは 3 種類ある。
